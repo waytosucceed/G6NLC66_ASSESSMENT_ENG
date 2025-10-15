@@ -1,0 +1,256 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Claim and Evidence (Part 1)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Claim: \"Daily exercise improves students' health.\"<br> Which evidence best supports this claim?",
+    "options": [
+      { "text": "Some students enjoy playing sports after school." },
+      { "text": "Doctors say that 30 minutes of exercise each day reduces the risk of illness." },
+      { "text": "Many schools have playgrounds for students." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Claim: \"Reading every day builds a stronger vocabulary.\"<br> Which evidence best supports this claim?",
+    "options": [
+      { "text": "Libraries often allow students to borrow books for free." },
+      { "text": "A survey showed that students who read daily knew 20% more words than those who did not." },
+      { "text": "Many children like reading adventure stories." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Claim: \"Recycling helps protect the environment.\"<br> Which evidence best supports this claim?",
+    "options": [
+      { "text": "Recycling bins are found in many schools." },
+      { "text": "Some people don’t like sorting their rubbish." },
+      { "text": "Recycling reduces the amount of rubbish sent to landfills by nearly 50%." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Claim: \"Using seatbelts reduces injuries in car accidents.\"<br> Which evidence best supports this claim?",
+    "options": [
+      { "text": "Police reported that people wearing seatbelts were 45% less likely to be seriously injured in accidents." },
+      { "text": "Many cars have seatbelts in the back seats." },
+      { "text": "Some people find seatbelts uncomfortable." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Claim: \"Group projects help students develop teamwork skills.\"<br> Which evidence best supports this claim?",
+    "options": [
+      { "text": "Students often work together on science experiments." },
+      { "text": "Some students prefer working alone." },
+      { "text": "A survey showed that 80% of students felt group projects taught them how to share ideas and cooperate." }
+    ],
+    "answer": 2
+  }
+]
+
+    },
+    {
+      "heading": "Claim and Evidence (Part 2)",
+      "questions": [
+  {
+    "questionNo": 6,
+    "question": "Claim: \"Too much screen time can affect sleep.\"<br> Supporting Statement: \"Doctors say that blue light from screens reduces melatonin, the hormone that helps us sleep.\"",
+    "options": [
+      { "text": "Stronger Evidence" },
+      { "text": "Weaker Evidence" },
+      { "text": "Strongest Evidence" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Claim: \"Recycling helps reduce waste.\" <br>Supporting Statement: \"Many people recycle in my neighbourhood.\"",
+    "options": [
+      { "text": "Stronger Evidence" },
+      { "text": "Weaker Evidence" },
+      { "text": "Strongest Evidence" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Claim: \"Video games can improve problem-solving skills.\" <br>Supporting Statement: \"A research report found that strategy game players scored higher on problem-solving tests than non-players.\"",
+    "options": [
+      { "text": "Stronger Evidence" },
+      { "text": "Weaker Evidence" },
+      { "text": "Strongest Evidence" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Claim: \"Listening to music can help students concentrate.\" <br>Supporting Statement: \"Some students say they enjoy music while studying.\"",
+    "options": [
+      { "text": "Weaker Evidence" },
+      { "text": "Stronger Evidence" },
+      { "text": "Strongest Evidence" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Claim: \"Plastic bags harm the environment.\" <br>Supporting Statement: \"A lot of research from universities said that plastic bags take hundreds of years to decompose in landfills.\"",
+    "options": [
+      { "text": "Stronger Evidence" },
+      { "text": "Weaker Evidence" },
+      { "text": "Strongest Evidence" }
+    ],
+    "answer": 2
+  }
+]
+
+
+   
+    },
+    {
+      "heading": "Identifying Counterclaims",
+      "questions": [
+  {
+    "questionNo": 11,
+    "question": "Claim: Books are better than movies for learning.<br> Which sentence is a counterclaim?",
+    "options": [
+      { "text": "Movies can make stories more engaging with visuals and sound." },
+      { "text": "Books improve imagination and vocabulary." },
+      { "text": "Reading books helps in developing focus." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Claim: Schools should start later in the morning.<br> Which sentence is a counterclaim?",
+    "options": [
+      { "text": "Later start times allow students to get enough sleep." },
+      { "text": "Parents find it difficult if schools start late, as it affects their work schedules." },
+      { "text": "Students feel more alert with later school hours." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Claim: Exams are the best way to measure learning.<br> Which sentence is a counterclaim?",
+    "options": [
+      { "text": "Exams test memory more than real understanding." },
+      { "text": "Exams encourage students to study hard." },
+      { "text": "Exams show who paid attention in class." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Claim: Sports should be mandatory in schools.<br> Which sentence is a counterclaim?",
+    "options": [
+      { "text": "Playing sports keeps students healthy and active." },
+      { "text": "Sports encourage teamwork among students." },
+      { "text": "Some students prefer to focus on academics instead of sports." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Claim: Technology improves learning in classrooms.<br> Which sentence is a counterclaim?",
+    "options": [
+      { "text": "Technology allows students to access information quickly." },
+      { "text": "Some students get distracted by using tablets and laptops in class." },
+      { "text": "Online tools make lessons more engaging." }
+    ],
+    "answer": 1
+  }
+]
+
+   
+    },
+    {
+      "heading": "Word meanings",
+      "questions": [
+  {
+    "questionNo": 16,
+    "question": "What does the word foster mean?",
+    "options": [
+      { "text": "To block or stop something from happening" },
+      { "text": "To encourage or support the growth of something" },
+      { "text": "To ignore a person’s ideas" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which sentence uses stipulate correctly?",
+    "options": [
+      { "text": "The teacher stipulated that homework must be submitted by Friday." },
+      { "text": "The teacher stipulated a song during the class party." },
+      { "text": "The teacher stipulated how loudly to laugh in class." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "If you ascertain something, you are:",
+    "options": [
+      { "text": "Guessing without checking" },
+      { "text": "Discovering it with certainty" },
+      { "text": "Forgetting it quickly" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which sentence shows the meaning of nuance best?",
+    "options": [
+      { "text": "She noticed a small nuance in the actor’s smile that showed he was nervous." },
+      { "text": "She found the nuance of her school bag under the bed." },
+      { "text": "He added nuance by repeating the same joke many times." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which word would best replace the highlighted word?<br> \"The principal wants to <b style='color:blue'>encourage</b> students to take part in more community service.\"",
+    "options": [
+      { "text": "Stipulate" },
+      { "text": "Ascertain" },
+      { "text": "Foster" }
+    ],
+    "answer": 2
+  }
+]
+
+    },
+    {
+      "heading": "Formal Letter Writing",
+      "questions": [
+        {
+          "questionNo": 1,
+          "button_text": "👉 Writing Activity 👈",
+          "title":"Writing",
+          "question": "You are concerned about the amount of plastic waste in your local community and how it harms the environment. Write a formal letter to the Editor of The Sydney Morning Herald, expressing your concern about this issue. <br>In your letter: <ul><li>Explain why plastic waste is a problem in your area.</li><li>Suggest some ways the community can reduce plastic use. </li><li>Request the newspaper to spread awareness and encourage people to take action.</li></ul>"
+         
+        }
+      ]
+    },
+    {
+      "heading": "Article Writing",
+      "questions": [
+        {
+          "questionNo": 1,
+          "button_text": "👉 Writing Activity 👈",
+          "title":"Writing",
+          "question": "Persuasive Article <br>Topic: \"Every School Should Have a Longer Lunch Break\" <br>Write a persuasive article (about 200 words) for your school magazine. <br>In your article:<ul><li>Start with a strong introduction that clearly states your opinion.</li><li>Give at least two convincing reasons why you support or disagree with the idea.</li><li>Use facts, examples, or logical arguments to make your point stronger.</li><li>End with a powerful conclusion that encourages readers to agree with your opinion.</li></ul> "
+         
+        }
+      ]
+    }
+  ]
+}
